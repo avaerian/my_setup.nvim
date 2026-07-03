@@ -23,3 +23,5 @@ vim.o.title = true
 vim.o.showmode = false --let status line display this instead
 vim.o.showcmdloc = "statusline"
 vim.o.inccommand = "split"
+
+vim.o.guicursor = "n-v-c-sm:block,i-ci-ve:ver25,r-cr-o:hor20"
