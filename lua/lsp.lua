@@ -1,18 +1,17 @@
-local lsp_servers = {
+vim.lsp.enable({
     'c3_lsp',
 --    'rust_analyzer',
+    'lsp_ls',
+    'gradle_ls',
     'stylua',
-    'lua_language_server',
+    'clangd',
+    'lua_ls',
     'pyright',
     'vue_ls',
-    'java-language-server',
-    'jls',
+    'jdtls',
     'kotlin_language_server',
-}
+})
 
---[[for _,serv in pairs(lsp_servers) do
-    vim.lsp.enable(serv)
-end]]--
 
 vim.diagnostic.config({
     severity_sort = true,
