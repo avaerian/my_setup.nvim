@@ -10,6 +10,7 @@ vim.lsp.enable({
     'vue_ls',
     'jdtls',
     'kotlin_language_server',
+    'v_analyzer',
 })
 
 
