@@ -42,8 +42,36 @@ return {
     {
         "jaredgorski/Mies.vim",
         config = function()
+            --[[
             vim.o.background = "light" -- or "dark"
             vim.cmd.colorscheme("mies")
+            ]]--
         end
+    },
+
+    {
+        "blazkowolf/gruber-darker.nvim",
+        opts = {
+            bold = true,
+            invert = {
+                signs = false,
+                tabline = false,
+                visual = false,
+            },
+            italic = {
+                strings = true,
+                comments = true,
+                operators = false,
+                folds = true,
+            },
+            undercurl = true,
+            underline = true,
+        },
+        config = function()
+            vim.o.background = "dark"
+            vim.cmd.colorscheme("gruber-darker")
+        end,
+        lazy = false,
+        priority = 1000,
     },
 }
